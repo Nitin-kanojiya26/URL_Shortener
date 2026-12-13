@@ -103,7 +103,6 @@ export default function App() {
           <img className="logo" src="/favicon.svg" alt="Shortener logo" />
           <h1 className="title">Shortener</h1>
         </div>
-        <span className="subtitle">100k-ready</span>
       </header>
 
       <form className="card" onSubmit={handleSubmit}>
